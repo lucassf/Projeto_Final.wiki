@@ -1,1 +1,1 @@
-Neste wiki será documentado o projeto desenvolvido para o curso de Programação Orientada a Objetos do 1º ano profissional do ITA. O projeto foi desenvolvido pelos alunos Lucas Soares e Gustavo Lackeski.
+Neste wiki será documentado o projeto final desenvolvido para o curso de Programação Orientada a Objetos do 1º ano profissional do ITA. O projeto foi desenvolvido pelos alunos Lucas Soares e Gustavo Lackeski.
