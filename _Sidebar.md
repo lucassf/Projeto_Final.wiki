@@ -1,5 +1,5 @@
 Introdução
-* [Idéia inicial](https://github.com/lucassf/Projeto_Final/wiki/Id%C3%A1ia-Inicial)
+* [Idéia inicial](https://github.com/lucassf/Projeto_Final/wiki/Id%C3%A9ia-Inicial)
 * [Projeto final](https://github.com/lucassf/Projeto_Final/wiki/Projeto-Final)
 * [Divisão do trabalho](https://github.com/lucassf/Projeto_Final/wiki/Divis%C3%A3o-do-trabalho)
 
