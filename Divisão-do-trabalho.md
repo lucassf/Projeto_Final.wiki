@@ -1,2 +1,2 @@
-Lucas: Banco de dados, web services e classes básicas para manipular dados
-Gustavo: Interfaces com o usuário e algumas manipulações de dados
+Lucas: Criação das tabelas do Banco de dados, serviços RestWeb services e classes básicas para manipular dados recebidos e enviados ao servidor MySQL.  
+Gustavo: Interfaces gráficas de comunicação com o usuário (classes JFrame e JPanel).
