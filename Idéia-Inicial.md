@@ -1,1 +1,2 @@
-A ideia inicial era criar um programa para delivery de restaurante. Ele teria uma parte do servidor(restaurante), a qual disponibilizaria o menu através de REST web services. E o cliente, o qual consumiria esse web service e mandaria uma notificação a ele quando realiza-se o pedido.
+A ideia inicial era criar um programa para delivery de restaurante. Ele teria uma parte do servidor(restaurante), a qual disponibilizaria o menu através de REST web services. E o cliente, o qual consumiria esse web service e mandaria uma notificação a ele quando realiza-se o pedido.  
+Entretanto devido a problemas de implementação de cliente decidiu-se abandonar esta idéia.
