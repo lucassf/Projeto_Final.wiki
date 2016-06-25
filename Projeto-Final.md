@@ -1,1 +1,1 @@
-[TODO]
+O projeto foi alterado para um programa de controle do inventário de um supermercado. Ele pode ser usado para adicionar categorias de produtos, produtos e seus preço de compra, venda, além de controle de clientes e fornecedores dos produtos.
