@@ -1,1 +1,3 @@
-O projeto foi alterado para um programa de controle do inventário de um supermercado. Ele pode ser usado para adicionar categorias de produtos, produtos e seus preço de compra, venda, além de controle de clientes e fornecedores dos produtos.
+O projeto foi alterado para um programa de controle do inventário de um supermercado. Ele pode ser usado para manipular as categorias de produtos, produtos e seus preço de compra, venda, além de permitir o controle dos fornecedores dos produtos. Para tal, criou-se tabelas utilizando-se o servidor MySQL.  
+O projeto **FinalProject** realiza uma conexão com o servidor MySQL e possui telas com tabelas que permitem a rápida pesquisa e manipulação dos elementos de uma tabela do DB (database).  
+O projeto **FinalProjectWeb** permite que o usuário modifique os elementos de uma tabela via web, sem a necessidade de executar o aplicativo FinalProject.
